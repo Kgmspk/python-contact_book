@@ -1,4 +1,4 @@
-# Contact Book
+# Python Contact Book
 
 A menu-driven command-line contact book written in Python that persists contacts in a local JSON file between runs.
 
@@ -14,4 +14,4 @@ A menu-driven command-line contact book written in Python that persists contacts
 Requires Python 3.10+ (uses only the Python standard library).
 
 ```bash
-python contact_book.py
+project 003.py
